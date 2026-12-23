@@ -1748,6 +1748,14 @@
     "featured": false
   },
   {
+    "name": "Site Access Check",
+    "url": "https://siteaccesscheck.com/",
+    "description": "Scans any web page for WCAG 2.2 accessibility issues with axe-core in a real browser and counts violations by severity, no account needed.",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
