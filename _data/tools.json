@@ -1748,6 +1748,14 @@
     "featured": false
   },
   {
+    "name": "PwdFortress Password CSV Converter",
+    "url": "https://www.pwdfortress.com/en/tools/password-csv-converter",
+    "description": "Converts password manager CSV exports from Chrome, LastPass, Bitwarden, 1Password, KeePassXC or Proton Pass into Chrome, Bitwarden or KeePassXC format, in the browser.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
