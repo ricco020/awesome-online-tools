@@ -1075,6 +1075,14 @@
     "featured": false
   },
   {
+    "name": "Refinance Break-Even Calculator",
+    "url": "https://z-ax.com/loancalc/refinance-break-even-calculator/",
+    "description": "Compares current and new loan payments from balance, rates, terms and closing costs, showing monthly saving, total interest change and break-even month.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
